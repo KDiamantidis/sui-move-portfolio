@@ -1,0 +1,9 @@
+[package]
+name = "developer_profile"
+edition = "2024.alpha"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+
+[addresses]
+developer_profile = "0x0"

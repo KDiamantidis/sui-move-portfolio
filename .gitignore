@@ -1,0 +1,10 @@
+# Ignore build folders in any sub-project
+**/build/
+**/traces/
+**/.trace
+**/.coverage*
+**/Pub.*.toml
+
+# System files
+.DS_Store
+
